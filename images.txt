@@ -13,3 +13,6 @@
 --platform=linux/arm64 maven:3.9-eclipse-temurin-17
 --platform=linux/arm64 eclipse-temurin:17-jre
 --platform=linux/arm64 nginx:alpine
+
+# 语音建卡 agentcore POC —— JDK21 基础镜像（运维 x86_64）
+--platform=linux/amd64 eclipse-temurin:21.0.13.1_2-jdk-alpine
